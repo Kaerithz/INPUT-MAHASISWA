@@ -1,0 +1,74 @@
+body {
+    background: linear-gradient(135deg, #C2E2FA 0%, #DD7BDF 100%);
+    min-height: 100vh;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+/* Menghilangkan background putih container */
+.container {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+/* NAVBAR DENGAN GAMBAR LATAR BELAKANG */
+
+
+.navbar {
+    border-bottom: 3px solid #ffc107;
+    background-color: #343a40 !important;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    min-height: 300px; /* dulu 200px, ubah jadi min-height */
+    
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+        url('https://fti.gunadarma.ac.id/assets/img/Bannerfti.png');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 2;
+}
+
+
+
+
+/* Branding navbar */
+.navbar-brand {
+    /* Pastikan teks berada di atas overlay dan terlihat jelas */
+    color: white !important;
+    font-size: 1.5rem; /* Tambah ukuran agar menonjol */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9); 
+}
+
+/* Judul halaman */
+.text-center {
+    color: #C47BE4;
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.5);
+}
+
+/* Tabel */
+.table {
+    background-color: #D78FEE;
+    border: 1px solid #dee2e6;
+}
+
+.table-dark th {
+    background-color: #343a40 !important;
+    border-color: #454d55;
+    color: white;
+}
+
+.bg-create {
+    background: linear-gradient(135deg, #C2E2FA 0%, #DD7BDF 100%);
+    min-height: 100vh;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
